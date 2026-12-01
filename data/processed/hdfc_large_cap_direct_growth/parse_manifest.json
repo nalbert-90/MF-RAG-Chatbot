@@ -2,13 +2,13 @@
   "scheme_id": "hdfc_large_cap_direct_growth",
   "scheme_name": "HDFC Large Cap Fund - Direct Growth",
   "citation_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
-  "parsed_at": "2026-11-30T16:03:06+00:00",
+  "parsed_at": "2026-12-01T23:01:57+00:00",
   "source_html_path": "raw/hdfc_large_cap_direct_growth/scheme_page.html",
-  "source_fetched_at": "2026-11-30T16:03:04+00:00",
-  "source_sha256": "73d36ee726ac7f99e222c4cf21351476f641247bffb724ccc8cfcecbdddc07d6",
+  "source_fetched_at": "2026-12-01T23:01:55+00:00",
+  "source_sha256": "bbef27f9800d64c594bd006750bf63969123372c101a3e3eab1acdab08f47df6",
   "output_path": "hdfc_large_cap_direct_growth/scheme_page.txt",
-  "line_count": 48,
-  "char_count": 1340,
+  "line_count": 49,
+  "char_count": 1347,
   "status": "ok",
   "error": null
 }
