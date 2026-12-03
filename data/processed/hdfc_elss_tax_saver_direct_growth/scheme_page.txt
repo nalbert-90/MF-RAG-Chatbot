@@ -1,5 +1,5 @@
 Lock-in period: 3Y
-NAV: 01 Dec '26 ₹1,598.15 Min. for SIP ₹500 Fund size (AUM) ₹15,108.43 Cr Expense ratio 1.18% Rating 5
+NAV: 02 Dec '26 ₹1,586.46 Min. for SIP ₹500 Fund size (AUM) ₹15,108.43 Cr Expense ratio 1.18% Rating 5
 Exit load, stamp duty and tax Exit load Nil Stamp duty on investment: 0.005% (from July 1st, 2020) from July 1st 2020 Tax implication If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%. Check past data
 Fund benchmark NIFTY 500 Total Return Index Scheme Information Document(SID)
 ### Return calculator
@@ -9,28 +9,27 @@ Would've become
 Historic returns
 1 year
 ₹60,000
-₹64,579
-+ 7.63 %
+₹64,081
++ 6.80 %
 3 years
 ₹1,80,000
-₹2,00,865
-+ 11.59 %
+₹1,99,372
++ 10.76 %
 5 years
 ₹3,00,000
-₹4,23,577
-+ 41.19 %
+₹4,20,345
++ 40.12 %
 10 years
 ₹6,00,000
-₹13,27,688
-+ 121.28 %
+₹13,17,879
++ 119.65 %
 ### Returns and rankings
 10Y
 All
 Fund returns
-+14.0%
-+15.9%
-+14.2%
-+14.4%
++13.3%
++15.2%
++14.3%
 Category average ( Equity ELSS )
 +12.3%
 +12.2%
