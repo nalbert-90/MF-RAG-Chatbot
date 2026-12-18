@@ -2,13 +2,13 @@
   "scheme_id": "hdfc_bse_sensex_index_direct_growth",
   "scheme_name": "HDFC BSE Sensex Index Fund - Direct Growth",
   "citation_url": "https://groww.in/mutual-funds/hdfc-bse-sensex-index-fund-direct-growth",
-  "parsed_at": "2026-12-17T11:14:10+00:00",
+  "parsed_at": "2026-12-18T10:46:59+00:00",
   "source_html_path": "raw/hdfc_bse_sensex_index_direct_growth/scheme_page.html",
-  "source_fetched_at": "2026-12-17T11:14:08+00:00",
-  "source_sha256": "0391809d0e56e3d9a213742d02cb9d9cea996e59f49e41f940c6bdef53a0dff5",
+  "source_fetched_at": "2026-12-18T10:46:57+00:00",
+  "source_sha256": "94b264dfb4e291d93404b887424f82f8eabd23a233c9e30050e87973a568f36c",
   "output_path": "hdfc_bse_sensex_index_direct_growth/scheme_page.txt",
-  "line_count": 49,
-  "char_count": 1319,
+  "line_count": 48,
+  "char_count": 1312,
   "status": "ok",
   "error": null
 }
