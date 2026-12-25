@@ -1,4 +1,4 @@
-NAV: 23 Dec '26 ₹794.58 Min. for SIP ₹100 Fund size (AUM) ₹9,352.43 Cr Expense ratio 0.23% Rating 1
+NAV: 24 Dec '26 ₹787.04 Min. for SIP ₹100 Fund size (AUM) ₹9,352.43 Cr Expense ratio 0.23% Rating 1
 Exit load, stamp duty and tax Exit load Exit load of 0.25% if redeemed within 3 days Stamp duty on investment: 0.005% (from July 1st, 2020) from July 1st 2020 Tax implication If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%. Check past data
 Fund benchmark BSE Sensex Total Return Index Scheme Information Document(SID)
 ### Return calculator
@@ -8,27 +8,27 @@ Would've become
 Historic returns
 1 year
 ₹60,000
-₹63,717
-+ 6.19 %
+₹63,164
++ 5.27 %
 3 years
 ₹1,80,000
-₹1,92,484
-+ 6.94 %
+₹1,90,705
++ 5.95 %
 5 years
 ₹3,00,000
-₹3,62,695
-+ 20.90 %
+₹3,59,279
++ 19.76 %
 10 years
 ₹6,00,000
-₹10,67,951
-+ 77.99 %
+₹10,57,373
++ 76.23 %
 ### Returns and rankings
 10Y
 Fund returns
-+6.2%
-+8.7%
-+13.3%
-+12.0%
++5.8%
++8.6%
++13.2%
++11.9%
 Category average ( Equity Large Cap )
 +9.4%
 +11.5%
