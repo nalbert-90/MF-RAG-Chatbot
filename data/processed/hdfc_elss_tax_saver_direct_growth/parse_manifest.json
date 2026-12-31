@@ -2,13 +2,13 @@
   "scheme_id": "hdfc_elss_tax_saver_direct_growth",
   "scheme_name": "HDFC ELSS Tax Saver Fund - Direct Plan Growth",
   "citation_url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
-  "parsed_at": "2026-12-30T12:12:25+00:00",
+  "parsed_at": "2026-12-31T12:41:11+00:00",
   "source_html_path": "raw/hdfc_elss_tax_saver_direct_growth/scheme_page.html",
-  "source_fetched_at": "2026-12-30T12:12:24+00:00",
-  "source_sha256": "0e4f8ccf0989280eee1cbe537be3a9d2a86a39fbf6fc793343ac3e8d6dad59aa",
+  "source_fetched_at": "2026-12-31T12:41:10+00:00",
+  "source_sha256": "dcf98a4c0b8a00141b58d98be7adb36e79727543c83ecba3c4f723f39fac805f",
   "output_path": "hdfc_elss_tax_saver_direct_growth/scheme_page.txt",
-  "line_count": 120,
-  "char_count": 3642,
+  "line_count": 119,
+  "char_count": 3634,
   "status": "ok",
   "error": null
 }

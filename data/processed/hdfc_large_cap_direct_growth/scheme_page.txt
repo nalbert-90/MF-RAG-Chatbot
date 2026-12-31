@@ -1,4 +1,4 @@
-NAV: 29 Dec '26 ₹1,273.38 Min. for SIP ₹100 Fund size (AUM) ₹41,863.23 Cr Expense ratio 1.00% Rating 4
+NAV: 30 Dec '26 ₹1,264.07 Min. for SIP ₹100 Fund size (AUM) ₹41,863.23 Cr Expense ratio 1.00% Rating 4
 Exit load, stamp duty and tax Exit load Exit load of 1% if redeemed within 1 year Stamp duty on investment: 0.005% (from July 1st, 2020) from July 1st 2020 Tax implication If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%. Check past data
 Fund benchmark NIFTY 100 Total Return Index Scheme Information Document(SID)
 HDFC ELSS Tax Saver Fund Direct Plan Growth
@@ -8,32 +8,31 @@ Total investment
 Would've become
 Historic returns
 ₹60,000
-₹62,774
-+ 4.62 %
+₹62,143
++ 3.57 %
 3 years
 ₹1,80,000
-₹1,92,429
-+ 6.91 %
+₹1,90,324
++ 5.74 %
 5 years
 ₹3,00,000
-₹3,82,806
-+ 27.60 %
+₹3,78,393
++ 26.13 %
 10 years
 ₹6,00,000
-₹11,59,769
-+ 93.29 %
+₹11,46,416
++ 91.07 %
 ### Returns and rankings
 10Y
 Fund returns
-+6.7%
-+12.2%
-+13.7%
-+13.1%
++6.4%
++12.0%
++13.4%
++13.0%
 Category average ( Equity Large Cap )
 +8.9%
 +11.0%
 +13.8%
-+13.0%
 Rank ( Equity Large Cap )
 ### Exit load, stamp duty and tax
 #### Exit load
