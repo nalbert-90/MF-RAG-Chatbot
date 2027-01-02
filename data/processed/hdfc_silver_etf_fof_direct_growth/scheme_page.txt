@@ -1,4 +1,4 @@
-NAV: 31 Dec '26 ₹24.27 Min. for SIP ₹100 Fund size (AUM) ₹3,222.10 Cr Expense ratio 0.22% Rating 4
+NAV: 01 Jan '27 ₹24.35 Min. for SIP ₹100 Fund size (AUM) ₹3,222.10 Cr Expense ratio 0.22% Rating 4
 Exit load, stamp duty and tax Exit load Exit load of 1%, if redeemed within 15 days. Stamp duty on investment: 0.005% (from July 1st, 2020) from July 1st 2020 Tax implication If you redeem within two years, returns are taxed as per your Income Tax slab. If you redeem after two years, returns are taxed at 12.5%. Check past data
 Fund benchmark Domestic Price of Silver Scheme Information Document(SID)
 ### Return calculator
@@ -8,26 +8,26 @@ Would've become
 Historic returns
 3 months
 ₹15,000
-₹13,414
--10.57 %
+₹13,579
+-9.47 %
 6 months
 ₹30,000
-₹23,854
--20.49 %
+₹24,263
+-19.12 %
 1 year
 ₹60,000
-₹42,093
--29.84 %
+₹42,922
+-28.46 %
 3 years
 ₹1,80,000
-₹2,16,651
-+ 20.36 %
+₹2,20,986
++ 22.77 %
 ### Returns and rankings
 Fund returns
--34.1%
--36.4%
-+23.4%
-+23.3%
+-33.3%
+-35.0%
++24.3%
++23.9%
 Category average ( Commodities Silver )
 -32.9%
 -30.1%
